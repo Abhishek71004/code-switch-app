@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+!.env.example
+*.db
+node_modules/
+frontend/dist/
+ml/results/*.json
+ml/datasets/prepared_language_tokens.csv
+.pytest_cache/
+coverage/

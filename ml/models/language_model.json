@@ -1,0 +1,12 @@
+{
+  "source": "trained-model",
+  "algorithm": "Char n-gram TF-IDF + Logistic Regression",
+  "scikit_learn_version": "1.7.1",
+  "classes": [
+    "bn",
+    "en",
+    "hi"
+  ],
+  "training_examples": 37,
+  "dataset": "Small manually labeled development dataset; not a benchmark"
+}
